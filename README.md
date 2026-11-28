@@ -1,2 +1,2 @@
-# RetiCalc-2627-ITPSUniba-GT40-
-Giuseppina RIvelli
+RetiCalc-2627-ITPSUniba-G40
+Giuseppina Rivelli
