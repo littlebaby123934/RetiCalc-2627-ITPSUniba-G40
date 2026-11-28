@@ -1,6 +1,6 @@
 # Consegna TCP - Reti di Calcolatori 2026-27
 
-**Gruppo:** GT40
+**Gruppo:** G40
 
 **Sistema operativo:** Windows 11 Home, versione 26H2
 
